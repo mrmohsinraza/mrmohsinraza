@@ -42,26 +42,6 @@
 
 </div>
 
-## `$ ./contributions --3d`
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution calendar"/>
-
-</div>
-
-## `$ ./stats --live`
-
-<div align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=mrmohsinraza&show_icons=true&hide_border=true&bg_color=070b10&title_color=00e676&icon_color=00e676&text_color=c9d1d9" alt="GitHub stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=mrmohsinraza&hide_border=true&background=070b10&ring=00e676&fire=00e676&currStreakLabel=00e676&sideLabels=c9d1d9&dates=7d8b84" alt="GitHub streak"/>
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrmohsinraza&layout=compact&hide_border=true&bg_color=070b10&title_color=00e676&text_color=c9d1d9" alt="Top languages"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrmohsinraza&theme=github_dark&utcOffset=5" alt="Most productive time (PKT)"/>
-
-</div>
-
 ## `$ cat ~/roadmap-2026.md`
 
 <div align="center">
