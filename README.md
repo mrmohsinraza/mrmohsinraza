@@ -42,22 +42,22 @@
 
 </div>
 
-## `$ cat ~/roadmap-2026.md`
-
 <div align="center">
 
-<img src="./assets/roadmap.svg" width="100%" alt="2026 roadmap — NetVanguard v2, CTF write-ups, first certification, internship"/>
+<img src="./assets/connect-header.svg" width="100%" alt="Connect — secure channel established"/>
 
-</div>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/mr-mohsinraza/">
-  <img src="https://img.shields.io/badge/LinkedIn-mr--mohsinraza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://github.com/mrmohsinraza">
+  <img src="./assets/channel-github.svg" width="100%" alt="GitHub — github.com/mrmohsinraza"/>
 </a>
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/mr-mohsinraza/">
+  <img src="./assets/channel-linkedin.svg" width="100%" alt="LinkedIn — linkedin.com/in/mr-mohsinraza"/>
+</a>
 
-<img src="./assets/footer.svg" width="100%" alt="Let's connect — security is not a product, but a process"/>
+<a href="mailto:sheikhmohsinraza.11@gmail.com">
+  <img src="./assets/channel-email.svg" width="100%" alt="Email — sheikhmohsinraza.11@gmail.com"/>
+</a>
+
+<img src="./assets/connect-footer.svg" width="100%" alt="Transmissions answered from Lahore, PK"/>
 
 </div>
