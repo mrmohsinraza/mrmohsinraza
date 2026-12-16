@@ -79,7 +79,6 @@ SSL/TLS & security-header checks · weighted risk scoring · HTML/JSON reporting
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrmohsinraza&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38d6f5" alt="Top languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mrmohsinraza&theme=tokyo-night&bg_color=0d1117&color=38d6f5&line=38d6f5&area=true" alt="Contribution activity graph"/>
 
 </div>
 
