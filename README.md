@@ -19,26 +19,18 @@
 ## 🛡️ Selected Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-
-### [NetVanguard](https://github.com/mrmohsinraza/netvanguard)
-
-Automated Python network reconnaissance & vulnerability-scanning framework built on Nmap — host discovery, OS fingerprinting, service/version detection, CVE lookup via the NVD API, SSL/TLS & security-header checks, weighted risk scoring, HTML/JSON reporting.
-
-`Python` · `Nmap` · `NVD API`
-
-    </td>
-    <td width="50%" valign="top">
-
-### [This Profile](https://github.com/mrmohsinraza/mrmohsinraza)
-
-A living GitHub identity — halftone 3D wordmark, ASCII portrait, live stats and a contribution snake that regenerates daily through GitHub Actions.
-
-`SVG` · `GitHub Actions` · `Automation`
-
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/mrmohsinraza/netvanguard">NetVanguard</a></h3>
+<p>Automated Python network reconnaissance &amp; vulnerability-scanning framework built on Nmap — host discovery, OS fingerprinting, service/version detection, CVE lookup via the NVD API, SSL/TLS &amp; security-header checks, weighted risk scoring, HTML/JSON reporting.</p>
+<p><code>Python</code> · <code>Nmap</code> · <code>NVD API</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/mrmohsinraza/mrmohsinraza">This Profile</a></h3>
+<p>A living GitHub identity — halftone 3D wordmark, ASCII portrait, live stats and a contribution snake that regenerates daily through GitHub Actions.</p>
+<p><code>SVG</code> · <code>GitHub Actions</code> · <code>Automation</code></p>
+</td>
+</tr>
 </table>
 
 ---
