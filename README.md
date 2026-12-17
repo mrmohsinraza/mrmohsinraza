@@ -61,3 +61,10 @@
 <img src="./assets/connect-footer.svg" width="100%" alt="Transmissions answered from Lahore, PK"/>
 
 </div>
+
+## About Mr Mohsin Raza
+
+Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP) in Lahore, Pakistan. He builds security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio, and focuses on network security, Linux, Python, web security, bug bounty hunting and CTFs.
+
+- Website: https://mrmohsinraza.github.io
+- LinkedIn: https://www.linkedin.com/in/mr-mohsinraza
