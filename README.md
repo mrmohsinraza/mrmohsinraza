@@ -20,8 +20,8 @@
 
 <div align="center">
 
-<a href="https://github.com/mrmohsinraza/netvanguard">
-  <img src="./assets/project-netvanguard.svg" width="100%" alt="NetVanguard — automated recon and vulnerability scanning"/>
+<a href="https://mrmohsinraza.github.io/projects/">
+  <img src="./assets/projects-carousel.svg" width="100%" alt="Featured projects — NetVanguard (automated recon and vulnerability scanning) and ArgusVeil (OSINT intelligence CLI)"/>
 </a>
 
 </div>
